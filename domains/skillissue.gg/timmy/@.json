@@ -1,11 +1,9 @@
 {
-  // Required — this is what proves ownership.
   "owner": {
-    "github": "CodeTimmy",   // required
+    "github": "CodeTimmy"
   },
-  // Required — at least one DNS record.
   "records": {
-    "ANAME": ["codetimmy.github.io"],   // DOES THIS WORK???
+    "ALIAS": "codetimmy.github.io",
     "MX": ["0 mx1.forwardemail.net", "0 mx2.forwardemail.net"],
     "TXT": ["forward-email=QXI1NE1FVldnbDdOT0JWRXpHNGprZ19FQVZwQ0NVOUYyb1Y1N0lGSDctNXNuTXFrSEFBaXhDNlVfWHVYelE="]
   }

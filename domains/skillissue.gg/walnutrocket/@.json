@@ -1,0 +1,20 @@
+{
+  "owner": {
+    "github": "tom2126-512515125fa",
+    "email": "humeta6651@gmail.com"
+  },
+  "records": {
+    "MX": ["10 mail.catchall.mx"],
+    "TXT": ["catchall-forward=1179229492@qq.com"]
+  }
+}
+
+
+
+
+
+
+
+
+
+

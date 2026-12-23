@@ -3,7 +3,8 @@
     "github": "CodeTimmy"
   },
   "records": {
-    "ALIAS": "codetimmy.github.io",
+    "A": ["185.199.108.153", "185.199.109.153", "185.199.110.153", "185.199.111.153"],
+    "AAAA": ["2606:50c0:8000::153", "2606:50c0:8001::153", "2606:50c0:8002::153", "2606:50c0:8003::153"],
     "MX": ["0 mx1.forwardemail.net", "0 mx2.forwardemail.net"],
     "TXT": ["forward-email=QXI1NE1FVldnbDdOT0JWRXpHNGprZ19FQVZwQ0NVOUYyb1Y1N0lGSDctNXNuTXFrSEFBaXhDNlVfWHVYelE="]
   }

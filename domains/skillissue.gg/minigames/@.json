@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "github": "CodeTimmy",
+  },
+  
+  "records": {
+    "A": ["84.130.6.133"],
+    "SRV": ["_minecraft._tcp.minigames.skillissue.gg 0 5 27027 minigames.skillissue.gg"]
+  }
+}

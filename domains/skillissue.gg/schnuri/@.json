@@ -1,12 +1,12 @@
 {
   "owner": {
-    "github": "schnuridev",   // required
+    "github": "schnuridev",
     "email": "schnurimc@gmail.com"
   },
 
   "description": "My Bio Website",
 
   "records": {
-    "CNAME": "target.example.net",      // a single hostname (no other records!)
+    "CNAME": "target.example.net",
   }
 }

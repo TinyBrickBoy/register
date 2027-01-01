@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "github": "schnuridev",
+    "email": "schnurimc@gmail.com"
+  },
+
+  "description": "My Bio Website",
+
+  "records": {
+    "CNAME": "target.example.net"
+  }
+}

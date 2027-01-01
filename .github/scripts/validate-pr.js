@@ -63,6 +63,21 @@ module.exports = async function validate({ github, context, core }) {
     const parts = path.split("/");
     const base = parts[parts.length - 1];
 
+    // A rename also deletes the old path, so check that one as well.
+    if (file.status === "renamed") {
+      const oldPath = file.previous_filename;
+      const [root, oldDomain, oldSub] = oldPath.split("/");
+      if (root !== "domains") {
+        errors.push(`\`${oldPath}\` is outside \`domains/\` and may not be moved.`);
+        continue;
+      }
+      const oldAnchor = await getJson(github, owner, repo, `domains/${oldDomain}/${oldSub}/@.json`, baseRef);
+      if (oldAnchor && !isOwner(oldAnchor, author)) {
+        violations.push(`\`${oldSub}.${oldDomain}\` is owned by @${oldAnchor?.owner?.github}, so @${author} cannot move records out of it.`);
+        continue;
+      }
+    }
+
     // 1) Only files inside domains/ are allowed.
     if (parts[0] !== "domains") {
       errors.push(`\`${path}\` is outside \`domains/\`. PRs may only add or edit files in \`domains/<domain>/<subdomain>/\`.`);
